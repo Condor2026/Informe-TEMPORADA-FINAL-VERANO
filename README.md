@@ -1,6 +1,6 @@
 # INFORME DE INTELIGENCIA DE AMENAZAS CIBERNÉTICAS (CTI)
 ## La Gran Red Criminal: Análisis de Interconexiones, Capacidades y Planes — Cierre de Verano 2026
-[Condor2026](image(1).jpg)
+[Condor2026](INFOGRAFIAjpg)
 
 **Clasificación:** TLP:CLEAR  
 **Autor:** @Panda_Sec_intel — GitHub: [Condor2026](https://github.com/Condor2026)  THREATINTEL
