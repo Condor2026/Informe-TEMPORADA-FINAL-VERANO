@@ -438,7 +438,7 @@ La **red 764** fue fundada en 2021 en Discord por Bradley Cadenhead (15-16 años
 
 ## 9.2 Serie Diabolic — OSINT para Crimen Organizado
 
-La serie Diabolic es un conjunto de plataformas OSINT pasivo-analíticas que monitorizan más de 70 periódicos digitales italianos, 60 españoles peninsulares, 18 baleares, y fuentes en Francia, Alemania, Irlanda y Latinoamérica para detección de patrones criminales.
+La serie Diabolic es un conjunto de plataformas OSINT pasivo-analíticas que monitorizan más de 70 periódicos digitales Europeos, italianos, 60 españoles peninsulares, 18 baleares, y fuentes en Francia, Alemania, Irlanda y Latinoamérica para detección de patrones criminales y cybercriminales.
 
 **Plataformas de la serie:**
 - `Diabolic_It` (Italia)
@@ -447,8 +447,8 @@ La serie Diabolic es un conjunto de plataformas OSINT pasivo-analíticas que mon
 - `Diabolic_Canarias` (Canarias)
 - `diabolic_france` (Francia)
 - `Diabolic_Latam` (Latinoamérica)
-- `Diabolic_Alemania` (Alemania)
 - `keltic_kraken` (Irlanda)
+- `Diabolic_Europe` (Europa)
 
 ## 9.3 Dossier goo.su — Análisis CTI Completo
 
