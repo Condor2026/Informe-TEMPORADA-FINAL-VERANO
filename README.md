@@ -109,7 +109,7 @@ El número de organizaciones activas de ransomware alcanzó un **máximo histór
 
 # 4. MAPA COMPLETO DE ACTORES (27 DOSSIERS CRUZADOS)
 
-![Condor](image.jpg)
+![Condor](infografia2.jpg)
 
 ## 4.1 Hacktivismo Prorruso y sus Aliados
 
