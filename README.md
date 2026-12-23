@@ -922,6 +922,8 @@ Las conexiones están documentadas:
 
 ## E.1 NUEVOS ACTORES: RUSSIAN LEGION — LA FRAGMENTACIÓN CONTINÚA
 
+![Condor2026](infografia.jpg)
+
 El ecosistema prorruso no deja de multiplicarse. En enero de 2026 emergió públicamente una nueva alianza hacktivista denominada **Russian Legion**, que se ha consolidado como un actor relevante en el panorama de amenazas híbridas.
 
 **Composición de la alianza:**
