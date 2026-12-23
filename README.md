@@ -8,6 +8,22 @@
 **Fuentes primarias:** 27 dossiers públicos de Condor2026 (KillNet, NoName057(16), CIBERWAR, CTI GLOBAL, CTI RUSSIAN, Jabaroot, ShinyHunters, Dossier 764 & Gov.eth, serie Diabolic, Keltic Kraken, goo.su, entre otros), Sistema Andrómeda (9.283 eventos, feb–jul 2026).  
 **Fuentes secundarias:** Check Point Research, Fortinet, Flashpoint, ESET, ExtraHop, CERT-EU, NCSC, CISA, Mjolnir Threat Analytics Center, Cyble, Mallory, Radware, WEF, CyberProof, NTT DATA, PwC, Panda Security.
 
+![Tema: CTI](https://img.shields.io/badge/Tema-CTI-blue)
+![Tema: Hacktivismo](https://img.shields.io/badge/Tema-Hacktivismo-red)
+![Tema: Ciberdelincuencia](https://img.shields.io/badge/Tema-Ciberdelincuencia-black)
+![Tema: OSINT](https://img.shields.io/badge/Tema-OSINT-informational)
+![Tema: Ransomware](https://img.shields.io/badge/Tema-Ransomware-critical)
+![Tema: APT](https://img.shields.io/badge/Tema-APT-orange)
+![Tema: Amenazas Híbridas](https://img.shields.io/badge/Tema-Amenazas%20Híbridas-purple)
+![Tema: Ciberespionaje](https://img.shields.io/badge/Tema-Ciberespionaje-darkblue)
+![Tema: Análisis Geopolítico](https://img.shields.io/badge/Tema-Análisis%20Geopolítico-yellow)
+![Tema: Infraestructura Criminal](https://img.shields.io/badge/Tema-Infraestructura%20Criminal-important)
+![Tema: Análisis de Riesgos](https://img.shields.io/badge/Tema-Análisis%20de%20Riesgos-success)
+![Tema: IOC](https://img.shields.io/badge/Tema-IOC-blueviolet)
+![Tema: Threat Actor Mapping](https://img.shields.io/badge/Tema-Threat%20Actor%20Mapping-teal)
+![Tema: Threat Landscape](https://img.shields.io/badge/Tema-Threat%20Landscape-brightgreen)
+![Tema: Ciberterrorismo](https://img.shields.io/badge/Tema-Ciberterrorismo-red)
+
 ---
 
 # ÍNDICE
