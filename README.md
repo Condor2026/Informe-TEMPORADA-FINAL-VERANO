@@ -8,21 +8,23 @@
 **Fuentes primarias:** 27 dossiers públicos de Condor2026 (KillNet, NoName057(16), CIBERWAR, CTI GLOBAL, CTI RUSSIAN, Jabaroot, ShinyHunters, Dossier 764 & Gov.eth, serie Diabolic, Keltic Kraken, goo.su, entre otros), Sistema Andrómeda (9.283 eventos, feb–jul 2026).  
 **Fuentes secundarias:** Check Point Research, Fortinet, Flashpoint, ESET, ExtraHop, CERT-EU, NCSC, CISA, Mjolnir Threat Analytics Center, Cyble, Mallory, Radware, WEF, CyberProof, NTT DATA, PwC, Panda Security.
 
-![CTI](https://img.shields.io/badge/Tema-CTI-blue)
-![Hacktivismo](https://img.shields.io/badge/Tema-Hacktivismo-red)
-![Ciberdelincuencia](https://img.shields.io/badge/Tema-Ciberdelincuencia-black)
-![OSINT](https://img.shields.io/badge/Tema-OSINT-informational)
-![Ransomware](https://img.shields.io/badge/Tema-Ransomware-critical)
-![APT](https://img.shields.io/badge/Tema-APT-orange)
-![Amenazas Híbridas](https://img.shields.io/badge/Tema-Amenazas%20Híbridas-purple)
-![Ciberespionaje](https://img.shields.io/badge/Tema-Ciberespionaje-darkblue)
-![Análisis Geopolítico](https://img.shields.io/badge/Tema-Análisis%20Geopolítico-yellow)
-![Infraestructura Criminal](https://img.shields.io/badge/Tema-Infraestructura%20Criminal-important)
-![Análisis de Riesgos](https://img.shields.io/badge/Tema-Análisis%20de%20Riesgos-success)
-![IOC](https://img.shields.io/badge/Tema-IOC-blueviolet)
-![Threat Actor Mapping](https://img.shields.io/badge/Tema-Threat%20Actor%20Mapping-teal)
-![Threat Landscape](https://img.shields.io/badge/Tema-Threat%20Landscape-brightgreen)
-![Ciberterrorismo](https://img.shields.io/badge/Tema-Ciberterrorismo-red)
+[![CTI](https://img.shields.io/badge/CTI-Inteligencia%20de%20Amenazas-blue.svg)]()
+[![OSINT](https://img.shields.io/badge/OSINT-Investigacion%20Abierta-informational.svg)]()
+[![Hacktivismo](https://img.shields.io/badge/Hacktivismo-Analisis-red.svg)]()
+[![Ciberdelincuencia](https://img.shields.io/badge/Ciberdelincuencia-Organizada-black.svg)]()
+[![Ransomware](https://img.shields.io/badge/Ransomware-Amenazas-critical.svg)]()
+[![APT](https://img.shields.io/badge/APT-Actores%20Avanzados-orange.svg)]()
+[![Ciberespionaje](https://img.shields.io/badge/Ciberespionaje-Inteligencia-darkblue.svg)]()
+[![Hacktivismo Prorruso](https://img.shields.io/badge/Hacktivismo%20Prorruso-Analisis-red.svg)]()
+[![Amenazas Hibridas](https://img.shields.io/badge/Amenazas%20Hibridas-Geopolitica-purple.svg)]()
+[![Geopolitica](https://img.shields.io/badge/Geopolitica-Analisis-yellow.svg)]()
+[![Threat Actor Mapping](https://img.shields.io/badge/Threat%20Actor%20Mapping-CTI-teal.svg)]()
+[![Infraestructura Criminal](https://img.shields.io/badge/Infraestructura%20Criminal-Analisis-black.svg)]()
+[![Cibercrimen Financiero](https://img.shields.io/badge/Cibercrimen%20Financiero-Analisis-green.svg)]()
+[![Supply Chain](https://img.shields.io/badge/Supply%20Chain-Security-blue.svg)]()
+[![Vulnerabilidades](https://img.shields.io/badge/Vulnerabilidades-Analisis-orange.svg)]()
+[![IOC](https://img.shields.io/badge/IOC-Indicators-blueviolet.svg)]()
+[![Analisis de Riesgos](https://img.shields.io/badge/Analisis%20de%20Riesgos-CTI-success.svg)]()
 
 ---
 
